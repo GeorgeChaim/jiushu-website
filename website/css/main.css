@@ -226,3 +226,54 @@ footer{background:var(--primary);color:rgba(255,255,255,0.5);padding:64px 0 0;}
   .pc-specs{grid-template-columns:1fr;}
 }
 @media(min-width:769px){.nav-toggle{display:none;}}
+
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;}
+.about-image-wrap{border-radius:var(--radius-lg);overflow:hidden;background:var(--bg-alt);aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;}
+.about-values{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px;}
+.about-value{border:1px solid var(--border);border-radius:var(--radius);padding:24px;}
+.about-value h4{font-size:15px;margin-bottom:6px;}
+.about-value p{font-size:13px;color:var(--text-secondary);line-height:1.6;}
+.about-timeline{position:relative;padding-left:32px;border-left:2px solid var(--border);margin-top:32px;}
+.timeline-item{position:relative;margin-bottom:32px;padding-left:16px;}
+.timeline-item::before{content:'';position:absolute;left:-38px;top:4px;width:12px;height:12px;border-radius:50%;background:var(--accent);border:3px solid var(--bg);}
+.timeline-item .year{font-family:var(--font-display);font-size:14px;font-weight:700;color:var(--accent);}
+.timeline-item h4{font-size:16px;margin:4px 0;}
+.timeline-item p{font-size:14px;color:var(--text-secondary);}
+.faq-list{max-width:720px;margin:48px auto;display:flex;flex-direction:column;gap:8px;}
+.faq-item{border:1px solid var(--border);border-radius:var(--radius-sm);overflow:hidden;transition:var(--transition);}
+.faq-item.open{border-color:var(--accent);}
+.faq-q{display:flex;justify-content:space-between;align-items:center;padding:20px 24px;cursor:pointer;font-weight:600;font-size:15px;transition:var(--transition);}
+.faq-q:hover{background:var(--bg-alt);}
+.faq-q .arrow{font-size:12px;transition:var(--transition);color:var(--text-secondary);}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg);color:var(--accent);}
+.faq-a{padding:0 24px;max-height:0;overflow:hidden;transition:max-height 300ms ease,padding 300ms ease;}
+.faq-item.open .faq-a{max-height:500px;padding:0 24px 20px;}
+.faq-a p{font-size:14px;color:var(--text-secondary);line-height:1.7;}
+.specs-showcase{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px;}
+.spec-card{text-align:center;padding:32px 16px;border:1px solid var(--border);border-radius:var(--radius);}
+.spec-card .icon{margin-bottom:12px;}
+.spec-card h4{font-size:14px;margin-bottom:6px;}
+.spec-card p{font-size:13px;color:var(--text-secondary);}
+.process-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:48px;}
+.process-step{text-align:center;}
+.process-step .step-num{width:40px;height:40px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:16px;margin:0 auto 12px;}
+.process-step h4{font-size:15px;margin-bottom:6px;}
+.process-step p{font-size:13px;color:var(--text-secondary);}
+.equip-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:32px;}
+.equip-card{border:1px solid var(--border);border-radius:var(--radius-sm);padding:20px;display:flex;gap:16px;align-items:center;}
+.equip-card .eq-icon{width:48px;height:48px;border-radius:10px;background:var(--accent-light);display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.equip-card h4{font-size:14px;margin-bottom:2px;}
+.equip-card p{font-size:12px;color:var(--text-secondary);}
+.testimonial-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:48px;}
+.testimonial-card{border:1px solid var(--border);border-radius:var(--radius);padding:32px;}
+.testimonial-card .stars{color:#F59E0B;margin-bottom:12px;font-size:14px;}
+.testimonial-card blockquote{font-size:14px;color:var(--text-secondary);line-height:1.7;margin-bottom:16px;font-style:italic;}
+.testimonial-card .author{display:flex;align-items:center;gap:12px;}
+.testimonial-card .author .avatar{width:40px;height:40px;border-radius:50%;background:var(--bg-alt);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;color:var(--accent);}
+.testimonial-card .author .name{font-weight:600;font-size:14px;}
+.testimonial-card .author .role{font-size:12px;color:var(--text-secondary);}
+@media(max-width:768px){
+  .about-grid,.testimonial-grid,.equip-grid,.specs-showcase{grid-template-columns:1fr;}
+  .process-steps{grid-template-columns:repeat(2,1fr);gap:32px;}
+  .about-values{grid-template-columns:1fr;}
+}

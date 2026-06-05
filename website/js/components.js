@@ -1,22 +1,7 @@
 // Nav + Footer loader
 (function() {
   var navHTML =
-  '<nav id="navbar">' +
-    '<div class="container nav-inner">' +
-      '<a href="/website/" class="nav-logo">Jiushu<span>.</span></a>' +
-      '<button class="nav-toggle" id="navToggle" aria-label="Menu">' +
-        '<span></span><span></span><span></span>' +
-      '</button>' +
-      '<ul class="nav-links" id="navLinks">' +
-        '<li><a href="/website/" class="nav-link">Home</a></li>' +
-        '<li><a href="/website/pages/products.html" class="nav-link">Products</a></li>' +
-        '<li><a href="/website/index.html#industries" class="nav-link">Industries</a></li>' +
-        '<li><a href="/website/index.html#why-us" class="nav-link">Why Us</a></li>' +
-        '<li><a href="/website/pages/contact.html" class="nav-link">Contact</a></li>' +
-        '<li><a href="/website/pages/inquiry.html" class="nav-cta nav-link">Request Quote</a></li>' +
-      '</ul>' +
-    '</div>' +
-  '</nav>';
+  '<nav id="navbar"><div class="container nav-inner"><a href="/website/" class="nav-logo">Jiushu<span>.</span></a><button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span><span></span><span></span></button><ul class="nav-links" id="navLinks"><li><a href="/website/" class="nav-link">Home</a></li><li><a href="/website/pages/products.html" class="nav-link">Products</a></li><li><a href="/website/pages/about.html" class="nav-link">About</a></li><li><a href="/website/index.html#industries" class="nav-link">Industries</a></li><li><a href="/website/pages/faq.html" class="nav-link">FAQ</a></li><li><a href="/website/pages/contact.html" class="nav-link">Contact</a></li><li><a href="/website/pages/inquiry.html" class="nav-cta nav-link">Request Quote</a></li></ul></div></nav>';
 
   var footerHTML =
   '<footer>' +
