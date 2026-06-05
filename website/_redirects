@@ -1,0 +1,3 @@
+/website/* /website/:splat 200
+/ /website/index.html 200
+/admin /website/admin/login.html 200

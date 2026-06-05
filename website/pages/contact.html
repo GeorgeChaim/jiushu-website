@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Contact - Jiushu Electronics</title>
+<meta name="description" content="Get in touch with Jiushu Electronics. Visit our factory or send us a message.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/main.css">
+<style>
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;padding:80px 0;}
+.contact-info h3{font-size:18px;margin-bottom:16px;margin-top:32px;}
+.contact-info h3:first-child{margin-top:0;}
+.contact-info p{font-size:15px;color:var(--text-secondary);line-height:1.6;}
+.contact-map{border-radius:var(--radius);overflow:hidden;background:var(--bg-alt);padding:40px;text-align:center;min-height:300px;display:flex;flex-direction:column;align-items:center;justify-content:center;}
+.contact-map .map-placeholder{width:100%;max-width:400px;}
+.map-row{display:flex;gap:12px;justify-content:center;font-size:14px;color:var(--text-secondary);margin-top:16px;}
+.contact-detail-card{border:1px solid var(--border);border-radius:var(--radius);padding:32px;}
+.contact-detail-card h4{font-size:15px;margin-bottom:4px;}
+.contact-detail-card p{font-size:14px;color:var(--text-secondary);}
+@media(max-width:768px){.contact-grid{grid-template-columns:1fr;gap:32px;padding:40px 0;}}
+</style>
+</head>
+<body>
+<div id="nav-placeholder"></div>
+<section class="page-header">
+  <div class="container">
+    <h1>Contact Us</h1>
+    <p>We'd love to hear from you. Visit our factory, give us a call, or send a message.</p>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info" data-aos="fade-up">
+        <h3>Factory Address</h3>
+        <p>3F, No.15 Jiyuan Street<br>Juzhou Second Industrial Zone<br>Shijie Town, Dongguan City<br>Guangdong Province, China</p>
+        <h3>Phone</h3>
+        <p>+86 13652636811<br>+86 13556771118</p>
+        <h3>Email</h3>
+        <p>zzhtdxed@163.com<br>zzyqrxed@gmail.com</p>
+        <h3>Business Hours</h3>
+        <p>Monday - Friday: 8:30 AM - 6:00 PM (CST)<br>Saturday: 9:00 AM - 12:00 PM</p>
+        <div style="margin-top:32px;">
+          <a href="inquiry.html" class="btn btn-primary">Send Inquiry &rarr;</a>
+        </div>
+      </div>
+      <div class="contact-map" data-aos="fade-left">
+        <div class="map-placeholder">
+          <svg viewBox="0 0 400 300" fill="none">
+            <rect width="400" height="300" rx="12" fill="#F1F5F9"/>
+            <circle cx="200" cy="150" r="30" fill="rgba(37,99,235,0.15)" stroke="#3B82F6" stroke-width="2"/>
+            <circle cx="200" cy="150" r="8" fill="#3B82F6"/>
+            <path d="M200 120 L200 180 M170 150 L230 150" stroke="rgba(37,99,235,0.3)" stroke-width="0.5"/>
+            <text x="200" y="215" text-anchor="middle" fill="#64748B" font-size="12" font-family="Inter">Dongguan, Guangdong</text>
+          </svg>
+        </div>
+        <div class="map-row">
+          <span>Google Maps</span>
+          <span>&middot;</span>
+          <span>Baidu Maps</span>
+          <span>&middot;</span>
+          <span>Apple Maps</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<div id="footer-placeholder"></div>
+<script src="../js/components.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>
